@@ -25,3 +25,7 @@ def run_simulation(node_count: int = 10, rounds: int = 5, seed: int = 7):
                               "mean_temperature_c": sum(x.temperature_c for x in readings) / len(readings),
                               "cluster_head_battery_pct": cluster_head.battery_pct})
     return transmissions
+
+if __name__ == "__main__":
+    for record in run_simulation():
+        print(record)
